@@ -12,3 +12,7 @@
 http://{$PUBLIC_IP} {
 	redir https://{$SITE_DOMAIN}{uri} permanent
 }
+
+safeai-service-dashboard.duckdns.org {
+	reverse_proxy safeai-service-dashboard:8000
+}
